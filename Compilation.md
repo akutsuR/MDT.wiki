@@ -1,3 +1,8 @@
+The below shows how to compile the core part
 > `git clone https://github.com/akutsuR/MDT.git`<br/>
-> `cd MDT`
-> `export MDTROOT=$PWD`
+> `cd MDT`<br/>
+> `export MDTROOT=$PWD`<br/>
+> `cd cpp`
+> `make clean`
+> `make all`
+
