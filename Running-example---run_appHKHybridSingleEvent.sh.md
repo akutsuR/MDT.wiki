@@ -5,5 +5,6 @@ The below is an example to run this script.<br/>
 > Open `envMDT.sh`, and set `**ROOT**` and `**WCSIMDIR**` properly<br/>
 > `bash compile.sh` <br/>
 > Open `$MDT/parameter/MDTParamenter_Hybrid.txt`, and set `****PAT_TO_MDT****` <br/>
+> In the .txt file. make sure that your # B&L PMTs (# 3-inch PMTs) are the same as `NumOfTubes_BoxandLine20inchHQE` (`NumOfTubes_PMT3inchR14374`). If not, set these variables to yours. Accordingly, set `MaxTubeID_BoxandLine20inchHQE` and `MaxTubeID_PMT3inchR14374` properly.
 > Open `$MDT/example/run_appHKHybridSingleEvent.sh`, and set `line 12, 23, 26` properly <br/>
 > Then, run the script <br/>
