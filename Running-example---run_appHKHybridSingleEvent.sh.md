@@ -1,9 +1,9 @@
 This script is located at `$MDT/example/run_appHKHybridSingleEvent.sh`. It runs appHKHybridSingleEvent that is one of the pre-existing applications. This applicaion take the standard WCSim output file as its input and deigitize the true hits (photoelectrons) saved in the input, and apply almost all the same trigger algorithm as WCSim's NDigiHits algorithm. The results are saved in an output ROOT file with the same format as the input file. By editing parameter file, several parameters, which can be varied in WCSim, can be varied. For example, dark rate and TTS of PMT can be varied. <br/>
 <br/>
-The below is an example to run this script.
-> `cd MDT`<br/>
-> Open envMDT.sh, and set **ROOT** and **WCSIMDIR** properly 
-> bash compile.sh
-> Open $MDT/parameter/MDTParamenter_Hybrid.txt, and set ****PAT_TO_MDT****
-> Open example/run_appHKHybridSingleEvent.sh, and set line 12, 23, 26 properly
-> Then, run the script
+The below is an example to run this script.<br/>
+> cd MDT <br/>
+> Open `envMDT.sh`, and set `**ROOT**` and `**WCSIMDIR**` properly<br/>
+> `bash compile.sh` <br/>
+> Open `$MDT/parameter/MDTParamenter_Hybrid.txt`, and set `****PAT_TO_MDT****` <br/>
+> Open `$MDT/example/run_appHKHybridSingleEvent.sh`, and set `line 12, 23, 26` properly <br/>
+> Then, run the script <br/>
