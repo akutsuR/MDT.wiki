@@ -4,13 +4,6 @@ The below is an example to run this script.
 > `cd MDT`<br/>
 > Open envMDT.sh, and set **ROOT** and **WCSIMDIR** properly 
 > bash compile.sh
-> Open $MDT/parameter/MDTParamenter_Hybrid.txt, and set ****PAT_TO_MDT**
-> `make clean`<br/>
-> `make all`<br/>
-Compilation of applications, which use MDT and WCSim, can be done as follows:<br/>
->`source YOU_CERN_ROOT/bin/thisroot.sh`<br/>
->`export WCSIMDIR=YOUR_WCSIM`<br/>
->`export LD_LIBRARY_PATH=${WCSIMDIR}:$LD_LIBRARY_PATH`<br/>
->`export LD_LIBRARY_PATH=${MDTROOT}:$LD_LIBRARY_PATH`<br/>
->`export WCRDROOT=$MDTROOT/app/utilities/WCRootData`<br/>
->`export LD_LIBRARY_PATH=${WCRDROOT}:$LD_LIBRARY_PATH`<br/>
+> Open $MDT/parameter/MDTParamenter_Hybrid.txt, and set ****PAT_TO_MDT****
+> Open example/run_appHKHybridSingleEvent.sh, and set line 12, 23, 26 properly
+> Then, run the script
